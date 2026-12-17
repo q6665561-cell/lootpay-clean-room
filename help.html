@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Помощь — LootPay</title>
+<link rel="icon" href="bolt.svg">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="layout.css">
+</head>
+<body data-page="help">
+<header>
+<div class="wrap nav">
+<a href="index.html" class="logo" aria-label="LootPay — Главная">
+<svg viewBox="0 0 105 40">
+<text x="0" y="29" fill="#111" font-family="Arial" font-weight="900" font-size="24" letter-spacing="-1.5">LOOT</text>
+<text x="59" y="29" fill="#111" font-family="Arial" font-weight="900" font-size="24" letter-spacing="-1.5">PAY</text>
+<path d="M52 0 62 12H56V23L46 12Z" fill="#4385ca"/>
+<path d="M53 40 43 28H49V17L59 28Z" fill="#65a8de"/>
+</svg>
+</a>
+<div class="search">
+<input id="search" autocomplete="off" placeholder="Поиск по играм" aria-label="Поиск" aria-controls="results">
+<button aria-label="Найти" id="find"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#969696" stroke-width="3"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg></button>
+<div class="search-results" id="results" hidden></div>
+</div>
+<nav id="links"></nav>
+<button class="account" id="account" aria-label="Меню профиля" aria-expanded="false"></button>
+<div class="dropdown" id="menu" hidden></div>
+</div>
+</header>
+<main id="app"><noscript>Для работы каталога включите JavaScript.</noscript></main>
+<footer id="footer"></footer>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="model.js"></script>
+<script src="library.js"></script>
+<script src="account.js"></script>
+<script src="shared.js"></script>
+<script>start('help')</script>
+</body>
+</html>
